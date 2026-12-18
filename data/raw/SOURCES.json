@@ -1,0 +1,78 @@
+{
+  "source": "Federal Reserve Bank of St. Louis, FRED",
+  "download_pattern": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=<SERIES_ID>",
+  "series": [
+    {
+      "series_id": "DTWEXBGS",
+      "name": "Broad U.S. Dollar Index",
+      "frequency": "Daily, index Jan 2006=100",
+      "url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "2006-01-02",
+      "last_observation": "2026-12-11",
+      "rows": 5465,
+      "sha256": "9ca6334a7cbf15b56898a6c38b162229a50a3ba07052a701b8d75c885dac2dda"
+    },
+    {
+      "series_id": "DEXUSEU",
+      "name": "USD per EUR",
+      "frequency": "Daily, U.S. dollars to 1 Euro",
+      "url": "https://fred.stlouisfed.org/series/DEXUSEU",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "1999-01-04",
+      "last_observation": "2026-12-11",
+      "rows": 7290,
+      "sha256": "c178d1fa43d2a7bf26d41326b1ec15f23d8232d42dbd9895299c77bd3c5df66a"
+    },
+    {
+      "series_id": "DEXJPUS",
+      "name": "JPY per USD",
+      "frequency": "Daily, Japanese Yen to 1 USD",
+      "url": "https://fred.stlouisfed.org/series/DEXJPUS",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "1971-01-04",
+      "last_observation": "2026-12-11",
+      "rows": 14595,
+      "sha256": "4de50776ad2ae6bcae6197cd7c6782808d3f4a5ae95f7db9cbe0aa914aefc996"
+    },
+    {
+      "series_id": "DEXCHUS",
+      "name": "CNY per USD",
+      "frequency": "Daily, Chinese Yuan to 1 USD",
+      "url": "https://fred.stlouisfed.org/series/DEXCHUS",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCHUS",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "1981-01-02",
+      "last_observation": "2026-12-11",
+      "rows": 11986,
+      "sha256": "8a1e45e9c3bee7990f84e4abdc34a5c5f5b69df8133ee54c297920521376056c"
+    },
+    {
+      "series_id": "DEXUSUK",
+      "name": "USD per GBP",
+      "frequency": "Daily, U.S. dollars to 1 Pound",
+      "url": "https://fred.stlouisfed.org/series/DEXUSUK",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSUK",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "1971-01-04",
+      "last_observation": "2026-12-11",
+      "rows": 14595,
+      "sha256": "7e9c2c37d9279a59e30933c6e4e86239afb52470d0826e8405d8705372a59dd0"
+    },
+    {
+      "series_id": "DEXCAUS",
+      "name": "CAD per USD",
+      "frequency": "Daily, Canadian Dollars to 1 USD",
+      "url": "https://fred.stlouisfed.org/series/DEXCAUS",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCAUS",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "1971-01-04",
+      "last_observation": "2026-12-11",
+      "rows": 14595,
+      "sha256": "2a12df4dec7117fb762bda6266b70922a153b1f863fade4f05b303a4d2f8e2f9"
+    }
+  ]
+}

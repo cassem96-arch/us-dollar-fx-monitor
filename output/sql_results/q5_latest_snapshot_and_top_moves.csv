@@ -1,0 +1,11 @@
+date_str,series_id,series_name,value,period_change,move_direction,trend_state,regime,is_unusual
+2025-04-03,DTWEXBGS,Broad U.S. Dollar Index,124.7316,-0.013052,Down,Downtrend,High,True
+2025-04-10,DTWEXBGS,Broad U.S. Dollar Index,125.089,-0.012154,Down,Downtrend,High,True
+2025-03-05,DTWEXBGS,Broad U.S. Dollar Index,126.504,-0.011661,Down,Downtrend,High,True
+2026-04-08,DTWEXBGS,Broad U.S. Dollar Index,119.0596,-0.010475,Down,Uptrend,Low,True
+2024-06-07,DTWEXBGS,Broad U.S. Dollar Index,123.549,0.009624,Up,Downtrend,High,True
+2024-11-12,DTWEXBGS,Broad U.S. Dollar Index,126.7762,0.009517,Up,Uptrend,High,True
+2024-11-06,DTWEXBGS,Broad U.S. Dollar Index,125.7035,0.009235,Up,Uptrend,High,True
+2026-07-30,DTWEXBGS,Broad U.S. Dollar Index,119.6753,-0.009222,Down,Uptrend,Low,True
+2024-01-16,DTWEXBGS,Broad U.S. Dollar Index,120.5759,0.008716,Up,Downtrend,Medium,True
+2025-04-04,DTWEXBGS,Broad U.S. Dollar Index,125.8129,0.008669,Up,Downtrend,High,True

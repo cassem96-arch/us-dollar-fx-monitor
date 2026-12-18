@@ -1,0 +1,31 @@
+{
+  "cleaning": {
+    "frequency": "daily",
+    "warmup_start": "2023-09-01",
+    "analysis_start": "2024-01-02",
+    "common_end_date": "2026-12-11",
+    "rows_loaded": 856,
+    "holiday_rows_dropped": 37,
+    "partial_rows_after_end_dropped": 0,
+    "leading_na_rows_dropped": 0,
+    "ffill_counts": {
+      "DTWEXBGS": 0,
+      "DEXUSEU": 0,
+      "DEXJPUS": 0,
+      "DEXCHUS": 0,
+      "DEXUSUK": 0,
+      "DEXCAUS": 0
+    },
+    "total_ffilled_cells": 0,
+    "rows_kept_with_warmup": 819,
+    "obs_in_window": 738,
+    "missing_values_remaining": 0
+  },
+  "regime_cuts": {
+    "regime_series": "DTWEXBGS",
+    "regime_label": "Broad USD Index",
+    "q33": 120.5051,
+    "q67": 122.3548
+  },
+  "primary_series": "DTWEXBGS"
+}

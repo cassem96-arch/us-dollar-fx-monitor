@@ -1,0 +1,7 @@
+series_id,series_name,unit,change_kind,frequency,is_primary,is_regime_indicator
+DTWEXBGS,Broad U.S. Dollar Index,index,pct,"Daily, index Jan 2006=100",True,True
+DEXUSEU,USD per EUR,USD/EUR,pct,"Daily, U.S. dollars to 1 Euro",False,False
+DEXJPUS,JPY per USD,JPY/USD,pct,"Daily, Japanese Yen to 1 USD",False,False
+DEXCHUS,CNY per USD,CNY/USD,pct,"Daily, Chinese Yuan to 1 USD",False,False
+DEXUSUK,USD per GBP,USD/GBP,pct,"Daily, U.S. dollars to 1 Pound",False,False
+DEXCAUS,CAD per USD,CAD/USD,pct,"Daily, Canadian Dollars to 1 USD",False,False
